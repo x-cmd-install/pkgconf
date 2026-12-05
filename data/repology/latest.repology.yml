@@ -1,5 +1,5 @@
-- repo: artix
-  subrepo: system
+- repo: manjaro_testing
+  subrepo: core
   srcname: pkgconf
   binname: pkgconf
   visiblename: pkgconf
@@ -9,17 +9,13 @@
   summary: Package compiler and linker metadata toolkit
   licenses:
     - ISC
-- repo: adelie_current
-  subrepo: system
+- repo: aerynos
   srcname: pkgconf
-  binname: pkgconf-doc
-  visiblename: pkgconf-doc
-  version: 1.9.4
-  origversion: 1.9.4-r0
-  status: outdated
-  summary: Toolkit for maintaining development package metadata (documentation)
-  maintainers:
-    - awilfox@adelielinux.org
+  visiblename: pkgconf
+  version: 3.0.11
+  origversion: null
+  status: newest
+  summary: Package compiler and linker metadata toolkit
   licenses:
     - ISC
 - repo: adelie_current
@@ -61,117 +57,132 @@
     - awilfox@adelielinux.org
   licenses:
     - ISC
-- repo: aerynos
+- repo: adelie_current
+  subrepo: system
   srcname: pkgconf
+  binname: pkgconf-doc
+  visiblename: pkgconf-doc
+  version: 1.9.4
+  origversion: 1.9.4-r0
+  status: outdated
+  summary: Toolkit for maintaining development package metadata (documentation)
+  maintainers:
+    - awilfox@adelielinux.org
+  licenses:
+    - ISC
+- repo: alpine_3_18
+  subrepo: main
+  srcname: pkgconf
+  binname: pkgconf
+  visiblename: pkgconf
+  version: 1.9.5
+  origversion: 1.9.5-r0
+  status: outdated
+  summary: development framework configuration tools
+  maintainers:
+    - ariadne@dereferenced.org
+  licenses:
+    - ISC
+- repo: alpine_3_18
+  subrepo: main
+  srcname: pkgconf
+  binname: pkgconf-dev
+  visiblename: pkgconf-dev
+  version: 1.9.5
+  origversion: 1.9.5-r0
+  status: outdated
+  summary: development framework configuration tools (development files)
+  maintainers:
+    - ariadne@dereferenced.org
+  licenses:
+    - ISC
+- repo: alpine_3_18
+  subrepo: main
+  srcname: pkgconf
+  binname: pkgconf-doc
+  visiblename: pkgconf-doc
+  version: 1.9.5
+  origversion: 1.9.5-r0
+  status: outdated
+  summary: development framework configuration tools (documentation)
+  maintainers:
+    - ariadne@dereferenced.org
+  licenses:
+    - ISC
+- repo: alpine_3_19
+  subrepo: main
+  srcname: pkgconf
+  binname: pkgconf
+  visiblename: pkgconf
+  version: 2.1.0
+  origversion: 2.1.0-r0
+  status: outdated
+  summary: development framework configuration tools
+  maintainers:
+    - ariadne@dereferenced.org
+  licenses:
+    - ISC
+- repo: alpine_3_19
+  subrepo: main
+  srcname: pkgconf
+  binname: pkgconf-dev
+  visiblename: pkgconf-dev
+  version: 2.1.0
+  origversion: 2.1.0-r0
+  status: outdated
+  summary: development framework configuration tools (development files)
+  maintainers:
+    - ariadne@dereferenced.org
+  licenses:
+    - ISC
+- repo: alpine_3_19
+  subrepo: main
+  srcname: pkgconf
+  binname: pkgconf-doc
+  visiblename: pkgconf-doc
+  version: 2.1.0
+  origversion: 2.1.0-r0
+  status: outdated
+  summary: development framework configuration tools (documentation)
+  maintainers:
+    - ariadne@dereferenced.org
+  licenses:
+    - ISC
+- repo: alpine_3_20
+  subrepo: main
+  srcname: pkgconf
+  binname: pkgconf
+  visiblename: pkgconf
+  version: 2.2.0
+  origversion: 2.2.0-r0
+  status: outdated
+  summary: development framework configuration tools
+  maintainers:
+    - ariadne@dereferenced.org
+  licenses:
+    - ISC
+- repo: alpine_3_20
+  subrepo: main
+  srcname: pkgconf
+  binname: pkgconf-dev
+  visiblename: pkgconf-dev
+  version: 2.2.0
+  origversion: 2.2.0-r0
+  status: outdated
+  summary: development framework configuration tools (development files)
+  maintainers:
+    - ariadne@dereferenced.org
+  licenses:
+    - ISC
+- repo: manjaro_unstable
+  subrepo: core
+  srcname: pkgconf
+  binname: pkgconf
   visiblename: pkgconf
   version: 3.0.11
-  origversion: null
+  origversion: 3.0.11-1
   status: newest
   summary: Package compiler and linker metadata toolkit
-  licenses:
-    - ISC
-- repo: alpine_3_18
-  subrepo: main
-  srcname: pkgconf
-  binname: pkgconf
-  visiblename: pkgconf
-  version: 1.9.5
-  origversion: 1.9.5-r0
-  status: outdated
-  summary: development framework configuration tools
-  maintainers:
-    - ariadne@dereferenced.org
-  licenses:
-    - ISC
-- repo: alpine_3_18
-  subrepo: main
-  srcname: pkgconf
-  binname: pkgconf-dev
-  visiblename: pkgconf-dev
-  version: 1.9.5
-  origversion: 1.9.5-r0
-  status: outdated
-  summary: development framework configuration tools (development files)
-  maintainers:
-    - ariadne@dereferenced.org
-  licenses:
-    - ISC
-- repo: alpine_3_18
-  subrepo: main
-  srcname: pkgconf
-  binname: pkgconf-doc
-  visiblename: pkgconf-doc
-  version: 1.9.5
-  origversion: 1.9.5-r0
-  status: outdated
-  summary: development framework configuration tools (documentation)
-  maintainers:
-    - ariadne@dereferenced.org
-  licenses:
-    - ISC
-- repo: alpine_3_19
-  subrepo: main
-  srcname: pkgconf
-  binname: pkgconf
-  visiblename: pkgconf
-  version: 2.1.0
-  origversion: 2.1.0-r0
-  status: outdated
-  summary: development framework configuration tools
-  maintainers:
-    - ariadne@dereferenced.org
-  licenses:
-    - ISC
-- repo: alpine_3_19
-  subrepo: main
-  srcname: pkgconf
-  binname: pkgconf-dev
-  visiblename: pkgconf-dev
-  version: 2.1.0
-  origversion: 2.1.0-r0
-  status: outdated
-  summary: development framework configuration tools (development files)
-  maintainers:
-    - ariadne@dereferenced.org
-  licenses:
-    - ISC
-- repo: alpine_3_19
-  subrepo: main
-  srcname: pkgconf
-  binname: pkgconf-doc
-  visiblename: pkgconf-doc
-  version: 2.1.0
-  origversion: 2.1.0-r0
-  status: outdated
-  summary: development framework configuration tools (documentation)
-  maintainers:
-    - ariadne@dereferenced.org
-  licenses:
-    - ISC
-- repo: alpine_3_20
-  subrepo: main
-  srcname: pkgconf
-  binname: pkgconf
-  visiblename: pkgconf
-  version: 2.2.0
-  origversion: 2.2.0-r0
-  status: outdated
-  summary: development framework configuration tools
-  maintainers:
-    - ariadne@dereferenced.org
-  licenses:
-    - ISC
-- repo: alpine_3_20
-  subrepo: main
-  srcname: pkgconf
-  binname: pkgconf-dev
-  visiblename: pkgconf-dev
-  version: 2.2.0
-  origversion: 2.2.0-r0
-  status: outdated
-  summary: development framework configuration tools (development files)
-  maintainers:
-    - ariadne@dereferenced.org
   licenses:
     - ISC
 - repo: alpine_3_20
@@ -455,6 +466,17 @@
     - fallback-mnt-aur@repology
   licenses:
     - ISC
+- repo: artix
+  subrepo: system
+  srcname: pkgconf
+  binname: pkgconf
+  visiblename: pkgconf
+  version: 3.0.11
+  origversion: 3.0.11-1
+  status: newest
+  summary: Package compiler and linker metadata toolkit
+  licenses:
+    - ISC
 - repo: carbs
   subrepo: core
   srcname: pkgconf
@@ -519,7 +541,7 @@
   binname: pkgconf
   visiblename: pkgconf
   version: 3.0.11
-  origversion: 3.0.11-r0
+  origversion: 3.0.11-r1
   status: newest
   summary: Provides compiler and linker configuration
   licenses:
@@ -530,7 +552,7 @@
   binname: pkgconf-devel
   visiblename: pkgconf-devel
   version: 3.0.11
-  origversion: 3.0.11-r0
+  origversion: 3.0.11-r1
   status: newest
   summary: Provides compiler and linker configuration (development files)
   licenses:
@@ -541,7 +563,7 @@
   binname: pkgconf-devel-static
   visiblename: pkgconf-devel-static
   version: 3.0.11
-  origversion: 3.0.11-r0
+  origversion: 3.0.11-r1
   status: newest
   summary: Provides compiler and linker configuration (development files) (static libraries)
   licenses:
@@ -552,7 +574,7 @@
   binname: pkgconf-doc
   visiblename: pkgconf-doc
   version: 3.0.11
-  origversion: 3.0.11-r0
+  origversion: 3.0.11-r1
   status: newest
   summary: Provides compiler and linker configuration (documentation)
   licenses:
@@ -563,7 +585,7 @@
   binname: pkgconf-libs
   visiblename: pkgconf-libs
   version: 3.0.11
-  origversion: 3.0.11-r0
+  origversion: 3.0.11-r1
   status: newest
   summary: Provides compiler and linker configuration (runtime library)
   licenses:
@@ -574,7 +596,7 @@
   binname: pkgconf-man
   visiblename: pkgconf-man
   version: 3.0.11
-  origversion: 3.0.11-r0
+  origversion: 3.0.11-r1
   status: newest
   summary: Provides compiler and linker configuration (manual pages)
   licenses:
@@ -641,13 +663,6 @@
   summary: A system for managing library compile/link flags.
   maintainers:
     - core-ports@crux.nu
-- repo: conancenter
-  srcname: pkgconf
-  visiblename: pkgconf
-  version: 1.9.3
-  origversion: null
-  status: legacy
-  vulnerable: true
 - repo: crux_38
   subrepo: core
   srcname: pkgconf
@@ -885,27 +900,6 @@
   categories:
     - dev-util
 - repo: fedora_40
-  subrepo: release
-  srcname: pkgconf
-  binnames:
-    - pkgconf
-    - libpkgconf
-    - libpkgconf-devel
-    - pkgconf-m4
-    - pkgconf-pkg-config
-    - bomtool
-    - pkgconf-debuginfo
-    - pkgconf-debugsource
-  visiblename: pkgconf
-  version: 2.1.0
-  origversion: 2.1.0-1.fc40
-  status: legacy
-  summary: Package compiler and linker metadata toolkit
-  licenses:
-    - ISC
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: updates
   srcname: pkgconf
   binnames:
@@ -924,6 +918,27 @@
   summary: Package compiler and linker metadata toolkit
   licenses:
     - ISC AND BSD-4-Clause AND BSD-2-Clause AND pkgconf AND MIT
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: release
+  srcname: pkgconf
+  binnames:
+    - pkgconf
+    - libpkgconf
+    - libpkgconf-devel
+    - pkgconf-m4
+    - pkgconf-pkg-config
+    - bomtool
+    - pkgconf-debuginfo
+    - pkgconf-debugsource
+  visiblename: pkgconf
+  version: 2.1.0
+  origversion: 2.1.0-1.fc40
+  status: legacy
+  summary: Package compiler and linker metadata toolkit
+  licenses:
+    - ISC
   categories:
     - Unspecified
 - repo: fedora_41
@@ -945,15 +960,6 @@
     - ISC AND BSD-4-Clause AND BSD-2-Clause AND pkgconf AND MIT
   categories:
     - Unspecified
-- repo: gobolinux
-  srcname: Pkgconf
-  visiblename: Pkgconf
-  version: 2.5.1
-  origversion: null
-  status: outdated
-  summary: Package compiler and linker metadata toolkit
-  licenses:
-    - ISC
 - repo: fedora_42
   subrepo: release
   srcname: pkgconf
@@ -1121,6 +1127,15 @@
   origversion: null
   status: outdated
   summary: Package compiler and linker metadata toolkit
+- repo: gobolinux
+  srcname: Pkgconf
+  visiblename: Pkgconf
+  version: 2.5.1
+  origversion: null
+  status: outdated
+  summary: Package compiler and linker metadata toolkit
+  licenses:
+    - ISC
 - repo: homebrew
   srcname: pkgconf
   visiblename: pkgconf
@@ -1267,6 +1282,18 @@
     - ISC
   categories:
     - dev-util
+- repo: nix_stable_24_11
+  srcname: libpkgconf
+  visiblename: pkgconf
+  version: 2.3.0
+  origversion: null
+  status: outdated
+  summary: Package compiler and linker metadata toolkit
+  maintainers:
+    - francesco@zanini.me
+    - torres.anderson.85@protonmail.com
+  licenses:
+    - ISC
 - repo: macports
   srcname: devel/pkgconf
   binname: pkgconf
@@ -1326,28 +1353,6 @@
   version: 3.0.10
   origversion: 3.0.10-1
   status: outdated
-  summary: Package compiler and linker metadata toolkit
-  licenses:
-    - ISC
-- repo: manjaro_testing
-  subrepo: core
-  srcname: pkgconf
-  binname: pkgconf
-  visiblename: pkgconf
-  version: 3.0.11
-  origversion: 3.0.11-1
-  status: newest
-  summary: Package compiler and linker metadata toolkit
-  licenses:
-    - ISC
-- repo: manjaro_unstable
-  subrepo: core
-  srcname: pkgconf
-  binname: pkgconf
-  visiblename: pkgconf
-  version: 3.0.11
-  origversion: 3.0.11-1
-  status: newest
   summary: Package compiler and linker metadata toolkit
   licenses:
     - ISC
@@ -1426,18 +1431,6 @@
     - torres.anderson.85@protonmail.com
   licenses:
     - ISC
-- repo: nix_stable_24_11
-  srcname: libpkgconf
-  visiblename: pkgconf
-  version: 2.3.0
-  origversion: null
-  status: outdated
-  summary: Package compiler and linker metadata toolkit
-  maintainers:
-    - francesco@zanini.me
-    - torres.anderson.85@protonmail.com
-  licenses:
-    - ISC
 - repo: nix_stable_25_05
   srcname: libpkgconf
   visiblename: pkgconf
@@ -1483,7 +1476,7 @@
   licenses:
     - ISC
 - repo: nix_stable_26_11
-  srcname: pkgconf-unwrapped
+  srcname: libpkgconf
   visiblename: pkgconf
   version: 3.0.10
   origversion: null
@@ -1494,7 +1487,7 @@
   licenses:
     - ISC
 - repo: nix_stable_26_11
-  srcname: libpkgconf
+  srcname: pkgconf-unwrapped
   visiblename: pkgconf
   version: 3.0.10
   origversion: null
@@ -2250,327 +2243,6 @@
   origversion: null
   status: outdated
   summary: A program which helps to configure compiler and linker flags for development frameworks.
-- repo: pardus_21
-  subrepo: main
-  srcname: pkgconf
-  binnames:
-    - pkgconf
-    - libpkgconf
-    - libpkgconf3
-    - libpkgconf-dev
-  visiblename: pkgconf
-  version: 1.7.4~git20210206+dcf529b
-  origversion: 1.7.4~git20210206+dcf529b-3
-  status: outdated
-  maintainers:
-    - andrewsh@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: pkgconf
-  binnames:
-    - pkgconf
-    - pkgconf-bin
-    - libpkgconf3
-    - libpkgconf-dev
-    - pkg-config
-  visiblename: pkgconf
-  version: 1.8.1
-  origversion: 1.8.1-4
-  status: outdated
-  maintainers:
-    - andrewsh@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot/main
-  srcname: pkgconf
-  binnames:
-    - pkgconf
-    - pkgconf-bin
-    - libpkgconf3
-    - libpkgconf-dev
-    - pkg-config
-  visiblename: pkgconf
-  version: 1.8.1
-  origversion: 1.8.1-4
-  status: outdated
-  maintainers:
-    - andrewsh@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: pkgconf
-  binnames:
-    - libpkgconf
-    - libpkgconf-dev
-    - libpkgconf3
-    - pkgconf
-  visiblename: pkgconf
-  version: 1.7.4~git20210206+dcf529b
-  origversion: 1.7.4~git20210206+dcf529b-3
-  status: outdated
-  maintainers:
-    - andrewsh@debian.org
-  categories:
-    - oldlibs
-  vulnerable: true
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: pkgconf
-  binnames:
-    - libpkgconf-dev
-    - libpkgconf3
-    - pkg-config
-    - pkgconf
-    - pkgconf-bin
-  visiblename: pkgconf
-  version: 1.8.1
-  origversion: 1.8.1-4
-  status: outdated
-  maintainers:
-    - andrewsh@debian.org
-  categories:
-    - libdevel
-  vulnerable: true
-- repo: debian_11
-  subrepo: bullseye/main
-  srcname: pkgconf
-  binnames:
-    - pkgconf
-    - libpkgconf
-    - libpkgconf3
-    - libpkgconf-dev
-  visiblename: pkgconf
-  version: 1.7.4~git20210206+dcf529b
-  origversion: 1.7.4~git20210206+dcf529b-3
-  status: outdated
-  maintainers:
-    - andrewsh@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: conancenter
-  srcname: pkgconf
-  visiblename: pkgconf
-  version: 1.7.4
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: pkgconf
-  binnames:
-    - pkgconf
-    - pkgconf-bin
-    - libpkgconf3
-    - libpkgconf-dev
-    - pkg-config
-  visiblename: pkgconf
-  version: 1.8.1
-  origversion: 1.8.1-1
-  status: outdated
-  maintainers:
-    - andrewsh@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: raspbian_stable
-  subrepo: main
-  srcname: pkgconf
-  binnames:
-    - pkgconf
-    - pkgconf-bin
-    - libpkgconf3
-    - libpkgconf-dev
-    - pkg-config
-  visiblename: pkgconf
-  version: 1.8.1
-  origversion: 1.8.1-4
-  status: outdated
-  maintainers:
-    - andrewsh@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: debian_12
-  subrepo: bookworm/main
-  srcname: pkgconf
-  binnames:
-    - pkgconf
-    - pkgconf-bin
-    - libpkgconf3
-    - libpkgconf-dev
-    - pkg-config
-  visiblename: pkgconf
-  version: 1.8.1
-  origversion: 1.8.1-1
-  status: outdated
-  maintainers:
-    - andrewsh@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: rocky_8
-  subrepo: BaseOS
-  srcname: pkgconf
-  visiblename: pkgconf
-  version: 1.4.2
-  origversion: 1.4.2-1.el8
-  status: outdated
-  summary: Package compiler and linker metadata toolkit
-  maintainers:
-    - infrastructure@rockylinux.org
-  licenses:
-    - ISC
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: pkgconf
-  binnames:
-    - pkgconf
-    - pkgconf-bin
-    - libpkgconf3
-    - libpkgconf-dev
-    - pkg-config
-  visiblename: pkgconf
-  version: 1.8.1
-  origversion: 1.8.1-4
-  status: outdated
-  maintainers:
-    - andrewsh@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: deepin_23
-  subrepo: main
-  srcname: pkgconf
-  binnames:
-    - pkgconf
-    - pkgconf-bin
-    - libpkgconf3
-    - libpkgconf-dev
-    - pkg-config
-  visiblename: pkgconf
-  version: 1.8.1
-  origversion: 1.8.1-4
-  status: outdated
-  maintainers:
-    - andrewsh@debian.org
-  categories:
-    - devel
-  vulnerable: true
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: pkgconf
-  binnames:
-    - pkgconf
-    - libpkgconf
-    - libpkgconf3
-    - libpkgconf-dev
-  visiblename: pkgconf
-  version: 1.7.4~git20210206+dcf529b
-  origversion: 1.7.4~git20210206+dcf529b-3
-  status: outdated
-  maintainers:
-    - andrewsh@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: pkgconf
-  visiblename: pkgconf
-  version: 1.4.2
-  origversion: 1.4.2-1.el8
-  status: outdated
-  summary: Package compiler and linker metadata toolkit
-  licenses:
-    - ISC
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openwrt_24_10_x86_64
-  subrepo: packages
-  srcname: feeds/packages/devel/pkgconf
-  binname: pkgconf
-  visiblename: pkgconf
-  version: 1.8.0
-  origversion: 1.8.0-r2
-  status: outdated
-  maintainers:
-    - rosenp@gmail.com
-  categories:
-    - devel
-  vulnerable: true
-- repo: centos_stream_8
-  subrepo: BaseOS
-  srcname: pkgconf
-  visiblename: pkgconf
-  version: 1.4.2
-  origversion: 1.4.2-1.el8
-  status: outdated
-  summary: Package compiler and linker metadata toolkit
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - ISC
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_stream_9
-  subrepo: BaseOS
-  srcname: pkgconf
-  binnames:
-    - pkgconf
-    - libpkgconf
-    - libpkgconf-devel
-    - pkgconf-m4
-    - pkgconf-pkg-config
-    - pkgconf-debuginfo
-    - pkgconf-debugsource
-  visiblename: pkgconf
-  version: 1.7.3
-  origversion: 1.7.3-10.el9
-  status: outdated
-  summary: Package compiler and linker metadata toolkit
-  maintainers:
-    - builder@centos.org
-  licenses:
-    - ISC
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_stream_9
-  subrepo: BaseOS
-  srcname: pkgconf
-  binnames:
-    - pkgconf
-    - libpkgconf
-    - libpkgconf-devel
-    - pkgconf-m4
-    - pkgconf-pkg-config
-    - pkgconf-debuginfo
-    - pkgconf-debugsource
-  visiblename: pkgconf
-  version: 1.7.3
-  origversion: 1.7.3-9.el9
-  status: outdated
-  summary: Package compiler and linker metadata toolkit
-  maintainers:
-    - builder@centos.org
-  licenses:
-    - ISC
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: almalinux_8
   subrepo: BaseOS
   srcname: pkgconf
@@ -2698,6 +2370,182 @@
   summary: Package compiler and linker metadata toolkit
   maintainers:
     - bugs@centos.org
+  licenses:
+    - ISC
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: centos_stream_8
+  subrepo: BaseOS
+  srcname: pkgconf
+  visiblename: pkgconf
+  version: 1.4.2
+  origversion: 1.4.2-1.el8
+  status: outdated
+  summary: Package compiler and linker metadata toolkit
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - ISC
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: centos_stream_9
+  subrepo: BaseOS
+  srcname: pkgconf
+  binnames:
+    - pkgconf
+    - libpkgconf
+    - libpkgconf-devel
+    - pkgconf-m4
+    - pkgconf-pkg-config
+    - pkgconf-debuginfo
+    - pkgconf-debugsource
+  visiblename: pkgconf
+  version: 1.7.3
+  origversion: 1.7.3-10.el9
+  status: outdated
+  summary: Package compiler and linker metadata toolkit
+  maintainers:
+    - builder@centos.org
+  licenses:
+    - ISC
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: centos_stream_9
+  subrepo: BaseOS
+  srcname: pkgconf
+  binnames:
+    - pkgconf
+    - libpkgconf
+    - libpkgconf-devel
+    - pkgconf-m4
+    - pkgconf-pkg-config
+    - pkgconf-debuginfo
+    - pkgconf-debugsource
+  visiblename: pkgconf
+  version: 1.7.3
+  origversion: 1.7.3-9.el9
+  status: outdated
+  summary: Package compiler and linker metadata toolkit
+  maintainers:
+    - builder@centos.org
+  licenses:
+    - ISC
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: conancenter
+  srcname: pkgconf
+  visiblename: pkgconf
+  version: 1.9.3
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: conancenter
+  srcname: pkgconf
+  visiblename: pkgconf
+  version: 1.7.4
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: debian_11
+  subrepo: bullseye/main
+  srcname: pkgconf
+  binnames:
+    - pkgconf
+    - libpkgconf
+    - libpkgconf3
+    - libpkgconf-dev
+  visiblename: pkgconf
+  version: 1.7.4~git20210206+dcf529b
+  origversion: 1.7.4~git20210206+dcf529b-3
+  status: outdated
+  maintainers:
+    - andrewsh@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: debian_12
+  subrepo: bookworm/main
+  srcname: pkgconf
+  binnames:
+    - pkgconf
+    - pkgconf-bin
+    - libpkgconf3
+    - libpkgconf-dev
+    - pkg-config
+  visiblename: pkgconf
+  version: 1.8.1
+  origversion: 1.8.1-1
+  status: outdated
+  maintainers:
+    - andrewsh@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: pkgconf
+  binnames:
+    - pkgconf
+    - pkgconf-bin
+    - libpkgconf3
+    - libpkgconf-dev
+    - pkg-config
+  visiblename: pkgconf
+  version: 1.8.1
+  origversion: 1.8.1-4
+  status: outdated
+  maintainers:
+    - andrewsh@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: deepin_23
+  subrepo: main
+  srcname: pkgconf
+  binnames:
+    - pkgconf
+    - pkgconf-bin
+    - libpkgconf3
+    - libpkgconf-dev
+    - pkg-config
+  visiblename: pkgconf
+  version: 1.8.1
+  origversion: 1.8.1-4
+  status: outdated
+  maintainers:
+    - andrewsh@debian.org
+  categories:
+    - devel
+  vulnerable: true
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: pkgconf
+  binnames:
+    - pkgconf
+    - libpkgconf
+    - libpkgconf3
+    - libpkgconf-dev
+  visiblename: pkgconf
+  version: 1.7.4~git20210206+dcf529b
+  origversion: 1.7.4~git20210206+dcf529b-3
+  status: outdated
+  maintainers:
+    - andrewsh@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: pkgconf
+  visiblename: pkgconf
+  version: 1.4.2
+  origversion: 1.4.2-1.el8
+  status: outdated
+  summary: Package compiler and linker metadata toolkit
   licenses:
     - ISC
   categories:
@@ -3030,6 +2878,158 @@
     - rosenp@gmail.com
   categories:
     - libs
+  vulnerable: true
+- repo: openwrt_24_10_x86_64
+  subrepo: packages
+  srcname: feeds/packages/devel/pkgconf
+  binname: pkgconf
+  visiblename: pkgconf
+  version: 1.8.0
+  origversion: 1.8.0-r2
+  status: outdated
+  maintainers:
+    - rosenp@gmail.com
+  categories:
+    - devel
+  vulnerable: true
+- repo: pardus_21
+  subrepo: main
+  srcname: pkgconf
+  binnames:
+    - pkgconf
+    - libpkgconf
+    - libpkgconf3
+    - libpkgconf-dev
+  visiblename: pkgconf
+  version: 1.7.4~git20210206+dcf529b
+  origversion: 1.7.4~git20210206+dcf529b-3
+  status: outdated
+  maintainers:
+    - andrewsh@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: pkgconf
+  binnames:
+    - pkgconf
+    - pkgconf-bin
+    - libpkgconf3
+    - libpkgconf-dev
+    - pkg-config
+  visiblename: pkgconf
+  version: 1.8.1
+  origversion: 1.8.1-4
+  status: outdated
+  maintainers:
+    - andrewsh@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot/main
+  srcname: pkgconf
+  binnames:
+    - pkgconf
+    - pkgconf-bin
+    - libpkgconf3
+    - libpkgconf-dev
+    - pkg-config
+  visiblename: pkgconf
+  version: 1.8.1
+  origversion: 1.8.1-4
+  status: outdated
+  maintainers:
+    - andrewsh@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: pkgconf
+  binnames:
+    - libpkgconf
+    - libpkgconf-dev
+    - libpkgconf3
+    - pkgconf
+  visiblename: pkgconf
+  version: 1.7.4~git20210206+dcf529b
+  origversion: 1.7.4~git20210206+dcf529b-3
+  status: outdated
+  maintainers:
+    - andrewsh@debian.org
+  categories:
+    - oldlibs
+  vulnerable: true
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: pkgconf
+  binnames:
+    - libpkgconf-dev
+    - libpkgconf3
+    - pkg-config
+    - pkgconf
+    - pkgconf-bin
+  visiblename: pkgconf
+  version: 1.8.1
+  origversion: 1.8.1-4
+  status: outdated
+  maintainers:
+    - andrewsh@debian.org
+  categories:
+    - libdevel
+  vulnerable: true
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: pkgconf
+  binnames:
+    - pkgconf
+    - pkgconf-bin
+    - libpkgconf3
+    - libpkgconf-dev
+    - pkg-config
+  visiblename: pkgconf
+  version: 1.8.1
+  origversion: 1.8.1-1
+  status: outdated
+  maintainers:
+    - andrewsh@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: raspbian_stable
+  subrepo: main
+  srcname: pkgconf
+  binnames:
+    - pkgconf
+    - pkgconf-bin
+    - libpkgconf3
+    - libpkgconf-dev
+    - pkg-config
+  visiblename: pkgconf
+  version: 1.8.1
+  origversion: 1.8.1-4
+  status: outdated
+  maintainers:
+    - andrewsh@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: rocky_8
+  subrepo: BaseOS
+  srcname: pkgconf
+  visiblename: pkgconf
+  version: 1.4.2
+  origversion: 1.4.2-1.el8
+  status: outdated
+  summary: Package compiler and linker metadata toolkit
+  maintainers:
+    - infrastructure@rockylinux.org
+  licenses:
+    - ISC
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: rocky_9
   subrepo: BaseOS
