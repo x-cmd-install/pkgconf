@@ -27,31 +27,12 @@ x install pkgconf
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/pkgconf) 上共有 **241** 个发行版报告此项目。**61** 个 ✅ 已是最新上游版本，**146** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.5.1` | ⚠️ outdated |
-| Debian 14 | `2.5.1` | ⚠️ outdated |
-| Debian 13 | `1.8.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.5.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.8.1` | ⚠️ outdated |
-| Arch | `3.0.11` | ✅ latest |
-| Homebrew | `3.0.11` | ✅ latest |
-| Fedora rawhide | `2.5.1` | ⚠️ outdated |
-| Nix unstable | `3.0.10` | ⚠️ outdated |
-| Void | `3.0.11` | ✅ latest |
-| Alpine edge | `3.0.11` | ✅ latest |
-| openSUSE Tumbleweed | `2.5.1` | ⚠️ outdated |
+| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-19 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## 改进这些数据
 
@@ -62,4 +43,4 @@ pkgconf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T09:38:19Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T09:21:44Z._
